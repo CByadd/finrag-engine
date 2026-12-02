@@ -1,0 +1,43 @@
+=== TABLE 0 ===
+Competitor | Strength | Weakness | Positioning
+Vantage Industries | Stronger export relationships | Slower turnaround on custom orders | Regional low-cost player
+Nova Manufacturing | Wider product portfolio | Higher pricing for small-batch orders | Regional low-cost player
+=== TABLE 1 ===
+Land | ₹190.52 lakh
+Building | ₹268.35 lakh
+Machinery | ₹429.81 lakh
+Software / Technology | ₹34.82 lakh
+Installation | ₹24.19 lakh
+Working Capital Margin | ₹179.08 lakh
+Marketing | ₹66.73 lakh
+Hiring | ₹29.69 lakh
+Contingency | ₹56.81 lakh
+Total Project Cost | ₹1,280.00 lakh
+=== TABLE 2 ===
+Promoter Contribution | ₹413.14 lakh
+Bank Loan | ₹864.78 lakh
+Investor Funding | ₹0.00 lakh
+Government Subsidy | ₹2.08 lakh
+Other Funding | ₹0.00 lakh
+Total Funding | ₹1,280.00 lakh
+=== TABLE 3 ===
+Particulars | Projected Year 1 | Projected Year 2 | Projected Year 3
+Projected Revenue | ₹2,216.71L | ₹2,505.76L | ₹2,832.50L
+Projected COGS | ₹1,921.22L | ₹2,171.74L | ₹2,454.93L
+Gross Profit | ₹295.49L | ₹334.02L | ₹377.57L
+EBITDA | ₹120.15L | ₹135.81L | ₹153.52L
+Net Profit | ₹55.52L | ₹82.86L | ₹74.97L
+Cash Flow | ₹170.45L | ₹166.25L | ₹205.52L
+=== TABLE 4 ===
+Existing Employees | 96
+New Employees (Post-Expansion) | 24
+Skilled Jobs Created | 10
+Technical Jobs Created | 4
+Administrative Jobs Created | 10
+Total Expected Employment Generation | 24
+=== TABLE 5 ===
+Risk Category | Description | Mitigation Strategy
+Customer Concentration Risk | A small number of customers account for a meaningful share of revenue, creating concentration risk. | Actively pursuing new customer acquisition to reduce dependency on top accounts.
+Competition Risk | Larger, better-capitalized competitors could undercut pricing on large orders. | Investing in quality, turnaround time, and customer relationships as differentiators.
+Technology Risk | Slower adoption of newer production technology relative to larger competitors could affect cost competitiveness. | Phased investment in automation and periodic technology audits.
+Market Risk | Demand may be affected by changing customer preferences or the entry of new competitors in the region. | Diversifying the customer base across regions and segments to reduce reliance on any single market.

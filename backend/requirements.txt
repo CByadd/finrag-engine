@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+pymupdf
+python-docx
+openpyxl
+requests
+qdrant-client

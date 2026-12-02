@@ -1,0 +1,65 @@
+{
+  "company_profile": {
+    "legal_name": "M/s. Erode Industries (Proprietorship Concern)",
+    "udyam_registration_number": "UDYAM-TN-02-1000001-SYN",
+    "cin": "Not Applicable",
+    "pan": "RGWUW9928N-SYN",
+    "date_of_incorporation": "2005-02-07",
+    "date_of_commencement_of_business": "2005-04-22",
+    "enterprise_category": "Small",
+    "legal_structure": "Sole Proprietorship",
+    "industry": "Textile & Garments",
+    "sub_industry": "Woven Garments",
+    "registered_office": "57, Industrial Estate, Erode, Tamil Nadu",
+    "operating_location": "Unit No. 76, Erode Industrial Cluster, Tamil Nadu"
+  },
+  "promoters": [
+    {
+      "name": "Priya Naidu",
+      "age": "55",
+      "role": "Managing Director",
+      "education": "B.Sc",
+      "ownership_percentage": "100%",
+      "industry_exp": "11 years",
+      "note": "Priya Naidu (Managing Director): Prior experience as a salaried professional in a related sector."
+    }
+  ],
+  "employee_strength": {
+    "total_employees": "96",
+    "permanent_employees": "55",
+    "contract_employees": "41",
+    "skilled_workers": "35",
+    "unskilled_workers": "26",
+    "administrative_staff": "11",
+    "technical_staff": "24",
+    "management_staff": "4"
+  },
+  "products_manufacturing": {
+    "main_product_service": "woven shirting fabric",
+    "secondary_products": "cotton knitwear, bed linen",
+    "production_capacity": "3963 pieces/month",
+    "current_utilization": "79%",
+    "average_selling_price": "I3,164.41",
+    "major_raw_materials": "cotton yarn, polyester fibre, dyes and chemicals, grey fabric",
+    "supplier_dependency": "Moderate - 2-3 key suppliers account for most purchases",
+    "facility_details": "The unit operates 1 facility/facilities. Manual/skilled-labour based production with select automated stations",
+    "inventory_management": "make-to-order with minimal finished goods inventory basis",
+    "logistics": "in-house fleet for local delivery, third-party logistics for long-distance"
+  },
+  "customers_markets": {
+    "target_customer_segment": "Small and medium businesses",
+    "business_model": "B2B",
+    "geographic_market": "Multi-state (Southern India)",
+    "major_customers": "Eastern Enterprises, Apex Retail Pvt Ltd, Global Group, Apex Enterprises",
+    "domestic_sales_percentage": "100%",
+    "export_sales_percentage": "0%",
+    "distribution_channels": "Retail partners, Online marketplace",
+    "online_sales_percentage": "27%",
+    "offline_sales_percentage": "73%"
+  },
+  "certifications": [
+    "GOTS",
+    "SEDEX",
+    "ISO 9001"
+  ]
+}

@@ -1,0 +1,5 @@
+[1/4] extracted 49 field(s) for MSME_001 (company_details)
+[2/4] error extracting MSME_001 (business_proposal): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900)
+[3/4] error extracting MSME_004 (company_details): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900)
+[4/4] extracted 89 field(s) for MSME_004 (business_proposal)
+DONE: extracted 2 document(s)
